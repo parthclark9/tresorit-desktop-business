@@ -62,3 +62,4 @@ Set up two or three permission templates before you invite a single person. Most
 Tresorit is a trademark of Tresorit AG. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behaviour described reflects the Windows desktop client as observed by the user.
 
 <!-- m:bf794ed404 -->
+
